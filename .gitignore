@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files
+*.h5
+*.keras
+*.pb
+saved_models/
+checkpoints/
+
+# Data
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.npy
+*.npz
+data/
+dataset/
+LungColonDataset/
+
+# Logs
+*.log
+logs/
+tensorboard_logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Documentation (keeping only main README)
+START_HERE.md
+START_HERE.txt
+NEXT_ACTIONS.md
+SETUP_GUIDE.md
+SETUP_INSTRUCTIONS.md
+RUN_THIS.txt
+SIMPLE_INSTRUCTIONS.txt
+QUICK_START.md
+PROJECT_SUMMARY.md
+IMPLEMENTATION_GUIDE.md
+00_READ_ME_FIRST.txt
+FILES_OVERVIEW.md
+PROJECT_COMPLETION_SUMMARY.txt
+COMMANDS.txt
+PROJECT_READY.txt
+FINAL_SUMMARY.md
